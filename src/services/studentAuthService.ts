@@ -9,7 +9,7 @@ const STORAGE_SESSION_KEY = 'tesseract_user_session_v2';
 const STORAGE_STUDENTS_LIST_KEY = 'tesseract_registered_students_v2';
 const STORAGE_OFFICERS_LIST_KEY = 'tesseract_registered_officers_v2';
 
-// Seeded Citizen / Student surveyors
+
 const INITIAL_STUDENT_SEED: StudentProfile[] = [
   {
     id: 'stu-tokyo-01',
